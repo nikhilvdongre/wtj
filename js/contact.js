@@ -23,7 +23,7 @@
     if (destination) text += `Destination: ${destination}\n`;
     text += `Message: ${message}`;
 
-    const whatsappUrl = `https://wa.me/919876543210?text=${encodeURIComponent(text)}`;
+    const whatsappUrl = `https://wa.me/919028523165?text=${encodeURIComponent(text)}`;
     window.open(whatsappUrl, '_blank');
   });
 })();
