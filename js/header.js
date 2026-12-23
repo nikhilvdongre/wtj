@@ -13,9 +13,9 @@ function wtjToggleMenu(btn) {
 
 /* ── CLOSE MENU ON OUTSIDE CLICK ─────────── */
 document.addEventListener('click', function (e) {
-  const nav  = document.querySelector('.wtj-navbar');
+  const nav = document.querySelector('.wtj-navbar');
   const menu = document.getElementById('wtjMobileMenu');
-  const btn  = document.querySelector('.wtj-hamburger');
+  const btn = document.querySelector('.wtj-hamburger');
   if (nav && !nav.contains(e.target) && menu.classList.contains('open')) {
     menu.classList.remove('open');
     btn.classList.remove('open');
@@ -43,3 +43,21 @@ window.addEventListener('scroll', function () {
     }
   });
 })();
+
+/* Mobile submenu toggle (Destinations / Services) */
+function wtjToggleSub(trigger) {
+  var item = trigger.parentElement;
+  var wasOpen = item.classList.contains('open');
+
+  // close any other open submenu
+  document.querySelectorAll('.wtj-mob-dropdown.open').forEach(function (el) {
+    el.classList.remove('open');
+    el.querySelector('.wtj-mob-toggle').setAttribute('aria-expanded', 'false');
+  });
+
+  if (!wasOpen) {
+    item.classList.add('open');
+    trigger.setAttribute('aria-expanded', 'true');
+  }
+  return false; // stops the "#" link from jumping to the top
+}

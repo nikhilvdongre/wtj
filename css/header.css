@@ -258,35 +258,6 @@
   color: var(--wtj-orange);
 }
 
-/* .wtj-dropdown { position: relative; }
-.wtj-dropdown-menu {
-  display: none;
-  position: absolute;
-  top: calc(100% + 10px);
-  left: 0;
-  background: var(--wtj-white);
-  border: 1px solid rgba(2, 31, 89, 0.10);
-  border-radius: 10px;
-  box-shadow: 0 8px 24px rgba(2, 31, 89, 0.12);
-  min-width: 210px;
-  padding: 8px;
-  z-index: 999;
-}
-.wtj-dropdown:hover .wtj-dropdown-menu { display: block; }
-.wtj-dropdown-menu a {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 9px 12px;
-  font-size: 13.5px;
-  border-radius: 6px;
-  color: var(--wtj-text);
-}
-.wtj-dropdown-menu a i { color: var(--wtj-orange); font-size: 15px; opacity: 1; }
-.wtj-dropdown-menu a:hover {
-  background: rgba(242, 116, 5, 0.08);
-  color: var(--wtj-orange);
-} */
 
 /* ── CTA BUTTONS ──────────────────────────── */
 .wtj-nav-cta {
@@ -485,4 +456,52 @@
     font-size: 9px;
     letter-spacing: 2px;
   }
+}
+
+/* ===== Mobile submenus (Destinations / Services) ===== */
+.wtj-mob-toggle {
+  cursor: pointer;
+}
+
+.wtj-mob-chevron {
+  transition: transform .3s ease;
+}
+
+.wtj-mob-dropdown.open>.wtj-mob-toggle .wtj-mob-chevron {
+  transform: rotate(180deg);
+}
+
+.wtj-mobile-links .wtj-mob-sub {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 0;
+  overflow: hidden;
+  background: rgba(0, 0, 0, .04);
+  transition: max-height .35s ease;
+}
+
+.wtj-mobile-links .wtj-mob-dropdown.open>.wtj-mob-sub {
+  max-height: 400px;
+}
+
+.wtj-mobile-links .wtj-mob-sub li a {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  padding-left: 36px;
+  font-size: .92em;
+}
+
+/* ===== Desktop dropdown icons: orange ===== */
+.wtj-nav-links .wtj-dropdown-menu a i {
+  color: #f5a623;
+  font-size: 1.1em;
+  margin-right: 6px;
+  transition: color .2s ease;
+}
+
+.wtj-nav-links .wtj-dropdown-menu a:hover i {
+  color: #e08e0b;
 }
