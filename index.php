@@ -25,7 +25,8 @@
 
 <body>
 
-  <div id="site-header"></div>
+ 
+  <?php include 'includes/header.php'; ?>
 
   <!-- ============================================
     SECTION 2: HERO
@@ -313,7 +314,7 @@
 
       <!-- VIEW ALL BUTTON -->
       <!--  <div class="wtj-destination-cta">
-      <a href="destinations.html" class="wtj-btn-secondary">
+      <a href="destinations.php" class="wtj-btn-secondary">
         <i class="ti ti-world" aria-hidden="true"></i> View All Destinations
       </a>
     </div>  -->
@@ -533,7 +534,7 @@
 
       <!-- VIEW ALL BUTTON -->
       <!-- <div class="wtj-package-cta">
-      <a href="packages.html" class="wtj-btn-secondary">
+      <a href="packages.php" class="wtj-btn-secondary">
         <i class="ti ti-suitcase" aria-hidden="true"></i> View All Packages
       </a>
     </div> -->
@@ -678,7 +679,7 @@
             </div>
           </div>
 
-          <a href="about.html" class="wtj-btn-primary">
+          <a href="about.php" class="wtj-btn-primary">
             <i class="ti ti-arrow-right" aria-hidden="true"></i> Know More About Us
           </a>
         </div>
@@ -835,12 +836,13 @@
     </div>
   </section>
 
-  <div id="site-footer"></div>
+  
+ <?php include 'includes/footer.php'; ?> 
 
   <!-- Scripts -->
   <script src="js/header.js"></script>
   <script src="js/script.js"></script>
-  <script src="/js/components.js" defer></script>
+  <!--   <script src="/js/components.js" defer></script> --> 
 </body>
 
 </html>

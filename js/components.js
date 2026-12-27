@@ -18,13 +18,13 @@ async function loadComponent(selector, file) {
 
 async function initComponents() {
   await Promise.all([
-    loadComponent("#site-header", "/includes/header.html"),
-    loadComponent("#site-footer", "/includes/footer.html")
+    loadComponent("#site-header", "/includes/header.php"),
+    loadComponent("#site-footer", "/includes/footer.php")
   ]);
 
   // Highlight the current page in the navigation
   const currentPage =
-    window.location.pathname.split("/").pop() || "index.html";
+    window.location.pathname.split("/").pop() || "index.php";
 
   document.querySelectorAll("#site-header .nav-menu a").forEach(link => {
     const linkPage = new URL(link.href).pathname.split("/").pop();

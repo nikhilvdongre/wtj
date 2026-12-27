@@ -18,7 +18,7 @@
 
       <!-- COLUMN 1: LOGO + TAGLINE + SOCIAL -->
       <div class="wtj-footer-col">
-        <a href="index.html" class="wtj-footer-logo">
+        <a href="index.php" class="wtj-footer-logo">
           <img src="media/logo.jpeg" alt="World Travel Junctions Logo" class="wtj-footer-logo-img" />
           <div class="wtj-footer-logo-text">
             <div class="wtj-footer-logo-line1">
@@ -46,11 +46,11 @@
       <!-- <div class="wtj-footer-col">
         <h3 class="wtj-footer-heading">Quick Links</h3>
         <ul class="wtj-footer-links">
-          <li><a href="index.html"><i class="ti ti-chevron-right" aria-hidden="true"></i> Home</a></li>
-          <li><a href="about.html"><i class="ti ti-chevron-right" aria-hidden="true"></i> About Us</a></li>
-          <li><a href="destinations.html"><i class="ti ti-chevron-right" aria-hidden="true"></i> Destinations</a></li>
-          <li><a href="packages.html"><i class="ti ti-chevron-right" aria-hidden="true"></i> Packages</a></li>
-          <li><a href="contact.html"><i class="ti ti-chevron-right" aria-hidden="true"></i> Contact</a></li>
+          <li><a href="index.php"><i class="ti ti-chevron-right" aria-hidden="true"></i> Home</a></li>
+          <li><a href="about.php"><i class="ti ti-chevron-right" aria-hidden="true"></i> About Us</a></li>
+          <li><a href="destinations.php"><i class="ti ti-chevron-right" aria-hidden="true"></i> Destinations</a></li>
+          <li><a href="packages.php"><i class="ti ti-chevron-right" aria-hidden="true"></i> Packages</a></li>
+          <li><a href="contact.php"><i class="ti ti-chevron-right" aria-hidden="true"></i> Contact</a></li>
         </ul>
       </div> -->
 
@@ -58,15 +58,15 @@
       <div class="wtj-footer-col">
         <h3 class="wtj-footer-heading">Tour Categories</h3>
         <ul class="wtj-footer-links">
-          <li><a href="destinations.html#international"><i class="ti ti-chevron-right" aria-hidden="true"></i>
+          <li><a href="international-tours.php"><i class="ti ti-chevron-right" aria-hidden="true"></i>
               International Tours</a></li>
-          <li><a href="destinations.html#domestic"><i class="ti ti-chevron-right" aria-hidden="true"></i> Domestic
+          <li><a href="domestic-tours.php"><i class="ti ti-chevron-right" aria-hidden="true"></i> Domestic
               Tours</a></li>
-          <li><a href="destinations.html#honeymoon"><i class="ti ti-chevron-right" aria-hidden="true"></i> Honeymoon
+          <li><a href="packages.php"><i class="ti ti-chevron-right" aria-hidden="true"></i> Honeymoon
               Packages</a></li>
-          <li><a href="destinations.html#adventure"><i class="ti ti-chevron-right" aria-hidden="true"></i> Adventure
+          <li><a href="packages.php"><i class="ti ti-chevron-right" aria-hidden="true"></i> Adventure
               Trips</a></li>
-          <li><a href="packages.html#group"><i class="ti ti-chevron-right" aria-hidden="true"></i> Group Tours</a></li>
+          <li><a href="packages.php"><i class="ti ti-chevron-right" aria-hidden="true"></i> Group Tours</a></li>
         </ul>
       </div>
 
@@ -74,19 +74,19 @@
       <div class="wtj-footer-col">
         <h3 class="wtj-footer-heading">Services we Provide</h3>
         <ul class="wtj-footer-links">
-          <li><a href="https://worldtraveljunctions.com/flight-tickets.html"><i class="ti ti-chevron-right"
+          <li><a href="https://worldtraveljunctions.com/flight-tickets.php"><i class="ti ti-chevron-right"
                 aria-hidden="true"></i>
               Fligt Tickets</a></li>
-          <li><a href="https://worldtraveljunctions.com/train-tickets.html"><i class="ti ti-chevron-right"
+          <li><a href="https://worldtraveljunctions.com/train-tickets.php"><i class="ti ti-chevron-right"
                 aria-hidden="true"></i> Train
               Tickets</a></li>
-          <li><a href="https://worldtraveljunctions.com/visa-support.html"><i class="ti ti-chevron-right"
+          <li><a href="https://worldtraveljunctions.com/visa-support.php"><i class="ti ti-chevron-right"
                 aria-hidden="true"></i>
               Visa Support</a></li>
-          <li><a href="https://worldtraveljunctions.com/passport-support.html"><i class="ti ti-chevron-right"
+          <li><a href="https://worldtraveljunctions.com/passport-support.php"><i class="ti ti-chevron-right"
                 aria-hidden="true"></i>
               Passport Support</a></li>
-          <li><a href="https://worldtraveljunctions.com/cruise.html"><i class="ti ti-chevron-right"
+          <li><a href="https://worldtraveljunctions.com/cruise.php"><i class="ti ti-chevron-right"
                 aria-hidden="true"></i> Cruise</a></li>
         </ul>
       </div>
@@ -125,9 +125,9 @@
     <div class="wtj-footer-bottom">
       <p>&copy; <span id="wtjYear"></span> World Travel Junctions. All Rights Reserved.</p>
       <div class="wtj-footer-bottom-links">
-        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="privacy-policy.php">Privacy Policy</a>
         <span class="wtj-footer-divider">|</span>
-        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="terms.php">Terms &amp; Conditions</a>
       </div>
       <p class="wtj-footer-credit">Made with <i class="ti ti-heart" aria-hidden="true"></i> in Nagpur</p>
     </div>

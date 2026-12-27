@@ -153,3 +153,51 @@
     if (e.key === 'Escape' && modal.classList.contains('wtj-open')) close();
   });
 })();
+
+/* ===== Tour image viewer (Check Details) ===== */
+(function () {
+  var box = document.getElementById('wtjImgBox');
+  var img = document.getElementById('wtjImgView');
+  var title = document.getElementById('wtjImgTitle');
+  var dl = document.getElementById('wtjImgDownload');
+  var close = document.getElementById('wtjImgClose');
+  if (!box) return;
+
+  function openBox(src, name) {
+    img.src = src;
+    img.alt = name || 'Tour details';
+    title.textContent = name || '';
+    dl.href = src;
+    dl.setAttribute('download', src.split('/').pop());  // saves with the file's own name
+    box.hidden = false;
+    document.body.style.overflow = 'hidden';
+    close.focus();
+  }
+
+  function closeBox() {
+    box.hidden = true;
+    img.src = '';
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-tour-image]');
+    if (btn) {
+      e.preventDefault();
+      openBox(
+        btn.getAttribute('data-tour-image'),
+        btn.getAttribute('data-title')
+      );
+    }
+  });
+
+  close.addEventListener('click', closeBox);
+
+  box.addEventListener('click', function (e) {
+    if (e.target === box || e.target.classList.contains('wtj-imgbox-stage')) closeBox();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (!box.hidden && e.key === 'Escape') closeBox();
+  });
+})();

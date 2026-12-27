@@ -36,7 +36,7 @@ window.addEventListener('scroll', function () {
 
 /* ── AUTO ACTIVE NAV LINK ─────────────────── */
 (function () {
-  const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+  const currentPage = window.location.pathname.split('/').pop() || 'index.php';
   document.querySelectorAll('.wtj-nav-links a, .wtj-mobile-links a').forEach(function (link) {
     if (link.getAttribute('href') === currentPage) {
       link.classList.add('active');

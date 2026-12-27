@@ -36,7 +36,7 @@
 
 <nav class="wtj-navbar" role="navigation" aria-label="Main navigation">
   <div class="wtj-nav-inner">
-    <a href="index.html" class="wtj-logo" aria-label="World Travel Junctions Home">
+    <a href="index.php" class="wtj-logo" aria-label="World Travel Junctions Home">
       <img src="media/logo.jpeg" alt="World Travel Junctions Logo" class="wtj-logo-img" />
       <div class="wtj-logo-text">
         <div class="wtj-logo-line1">
@@ -47,47 +47,47 @@
     </a>
 
     <ul class="wtj-nav-links" role="list">
-      <li class="active-item"><a href="index.html" class="active">Home</a></li>
+      <li class="active-item"><a href="index.php" class="active">Home</a></li>
       <li class="wtj-dropdown">
         <a href="#">Destinations <i class="ti ti-chevron-down" aria-hidden="true"></i></a>
         <div class="wtj-dropdown-menu" role="menu">
-          <a href="destinations.html#international" role="menuitem"><i class="ti ti-world" aria-hidden="true"></i>
+          <a href="international-tours.php" role="menuitem"><i class="ti ti-world" aria-hidden="true"></i>
             International Tours</a>
-          <a href="destinations.html#domestic" role="menuitem"><i class="ti ti-map" aria-hidden="true"></i> Domestic
+          <a href="domestic-tours.php" role="menuitem"><i class="ti ti-map" aria-hidden="true"></i> Domestic
             Tours</a>
-          <!-- <a href="destinations.html#adventure" role="menuitem"><i class="ti ti-mountain" aria-hidden="true"></i>
+          <!-- <a href="destinations.php#adventure" role="menuitem"><i class="ti ti-mountain" aria-hidden="true"></i>
             Adventure Trips</a>
-          <a href="destinations.html#honeymoon" role="menuitem"><i class="ti ti-heart" aria-hidden="true"></i> Honeymoon
+          <a href="destinations.php#honeymoon" role="menuitem"><i class="ti ti-heart" aria-hidden="true"></i> Honeymoon
             Packages</a> -->
         </div>
       </li>
       <li class="wtj-dropdown">
-        <a href="#">Packages </a>
+        <a href="packages.php">Packages </a>
         <!-- <div class="wtj-dropdown-menu" role="menu">
-          <a href="packages.html#group" role="menuitem"><i class="ti ti-users" aria-hidden="true"></i> Group Tours</a>
-          <a href="packages.html#family" role="menuitem"><i class="ti ti-home-heart" aria-hidden="true"></i> Family
+          <a href="packages.php#group" role="menuitem"><i class="ti ti-users" aria-hidden="true"></i> Group Tours</a>
+          <a href="packages.php#family" role="menuitem"><i class="ti ti-home-heart" aria-hidden="true"></i> Family
             Packages</a>
-          <a href="packages.html#budget" role="menuitem"><i class="ti ti-tag" aria-hidden="true"></i> Budget Tours</a>
+          <a href="packages.php#budget" role="menuitem"><i class="ti ti-tag" aria-hidden="true"></i> Budget Tours</a>
         </div> -->
       </li>
 
       <li class="wtj-dropdown">
         <a href="#">Services <i class="ti ti-chevron-down" aria-hidden="true"></i></a>
         <div class="wtj-dropdown-menu" role="menu">
-          <a href="flight-tickets.html" role="menuitem"><i class="ti ti-plane" aria-hidden="true"></i> Flight
+          <a href="flight-tickets.php" role="menuitem"><i class="ti ti-plane" aria-hidden="true"></i> Flight
             Tickets</a>
-          <a href="visa-support.html" role="menuitem"><i class="ti ti-certificate" aria-hidden="true"></i> Visa
+          <a href="visa-support.php" role="menuitem"><i class="ti ti-certificate" aria-hidden="true"></i> Visa
             Support</a>
-          <a href="passport-support.html" role="menuitem"><i class="ti ti-id" aria-hidden="true"></i> Passport
+          <a href="passport-support.php" role="menuitem"><i class="ti ti-id" aria-hidden="true"></i> Passport
             Support</a>
-          <a href="train-tickets.html" role="menuitem"><i class="ti ti-train" aria-hidden="true"></i> Train Tickets</a>
-          <a href="cruise.html" role="menuitem"><i class="ti ti-ship" aria-hidden="true"></i> Cruise</a>
+          <a href="train-tickets.php" role="menuitem"><i class="ti ti-train" aria-hidden="true"></i> Train Tickets</a>
+          <a href="cruise.php" role="menuitem"><i class="ti ti-ship" aria-hidden="true"></i> Cruise</a>
         </div>
       </li>
-      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="gallery.php">Gallery</a></li>
 
-      <li><a href="about.html">About Us</a></li>
-      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="about.php">About Us</a></li>
+      <li><a href="contact.php">Contact Us</a></li>
     </ul>
 
     <div class="wtj-nav-cta">
@@ -108,7 +108,7 @@
 
   <div class="wtj-mobile-menu" id="wtjMobileMenu" role="menu">
     <ul class="wtj-mobile-links">
-      <li><a href="index.html">Home <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="index.php">Home <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
 
       <!-- Destinations submenu -->
       <li class="wtj-mob-dropdown">
@@ -117,13 +117,13 @@
           Destinations <i class="ti ti-chevron-down wtj-mob-chevron" aria-hidden="true"></i>
         </a>
         <ul class="wtj-mob-sub" id="wtjMobDest">
-          <li><a href="destinations.html#international"><i class="ti ti-world" aria-hidden="true"></i> International
+          <li><a href="destinations.php#international"><i class="ti ti-world" aria-hidden="true"></i> International
               Tours</a></li>
-          <li><a href="destinations.html#domestic"><i class="ti ti-map" aria-hidden="true"></i> Domestic Tours</a></li>
+          <li><a href="destinations.php#domestic"><i class="ti ti-map" aria-hidden="true"></i> Domestic Tours</a></li>
         </ul>
       </li>
 
-      <li><a href="packages.html">Packages <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="packages.php">Packages <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
 
       <!-- Services submenu -->
       <li class="wtj-mob-dropdown">
@@ -132,26 +132,26 @@
           Services <i class="ti ti-chevron-down wtj-mob-chevron" aria-hidden="true"></i>
         </a>
         <ul class="wtj-mob-sub" id="wtjMobServices">
-          <li><a href="flight-tickets.html"><i class="ti ti-plane" aria-hidden="true"></i> Flight Tickets</a></li>
-          <li><a href="visa-support.html"><i class="ti ti-certificate" aria-hidden="true"></i> Visa Support</a></li>
-          <li><a href="passport-support.html"><i class="ti ti-id" aria-hidden="true"></i> Passport Support</a></li>
-          <li><a href="train-tickets.html"><i class="ti ti-train" aria-hidden="true"></i> Train Tickets</a></li>
-          <li><a href="cruise.html"><i class="ti ti-ship" aria-hidden="true"></i> Cruise</a></li>
+          <li><a href="flight-tickets.php"><i class="ti ti-plane" aria-hidden="true"></i> Flight Tickets</a></li>
+          <li><a href="visa-support.php"><i class="ti ti-certificate" aria-hidden="true"></i> Visa Support</a></li>
+          <li><a href="passport-support.php"><i class="ti ti-id" aria-hidden="true"></i> Passport Support</a></li>
+          <li><a href="train-tickets.php"><i class="ti ti-train" aria-hidden="true"></i> Train Tickets</a></li>
+          <li><a href="cruise.php"><i class="ti ti-ship" aria-hidden="true"></i> Cruise</a></li>
         </ul>
       </li>
 
-      <li><a href="gallery.html">Gallery <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
-      <li><a href="about.html">About Us <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
-      <li><a href="contact.html">Contact Us <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="gallery.php">Gallery <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="about.php">About Us <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="contact.php">Contact Us <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
     </ul>
     <!-- <ul class="wtj-mobile-links">
-      <li><a href="index.html">Home <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
-      <li><a href="destinations.html">Destinations <i class="ti ti-chevron-down" aria-hidden="true"></i><i
+      <li><a href="index.php">Home <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="destinations.php">Destinations <i class="ti ti-chevron-down" aria-hidden="true"></i><i
             class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
-      <li><a href="packages.html">Packages <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
-      <li><a href="about.html">About Us <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
-      <li><a href="gallery.html">Gallery <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
-      <li><a href="contact.html">Contact Us <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="packages.php">Packages <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="about.php">About Us <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="gallery.php">Gallery <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
+      <li><a href="contact.php">Contact Us <i class="ti ti-arrow-right" aria-hidden="true"></i></a></li>
     </ul> -->
     <div class="wtj-mobile-cta">
       <a href="tel:+919028523165" class="wtj-mob-call"><i class="ti ti-phone" aria-hidden="true"></i> Call Us</a>

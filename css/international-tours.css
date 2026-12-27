@@ -1003,3 +1003,336 @@ html {
   color: var(--wtj-blue);
   font-weight: 600;
 }
+
+
+/* ===== Two-card row (Dubai section) ===== */
+.wtj-tour-grid.wtj-tour-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.wtj-tour-grid-2 .wtj-tour2-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.wtj-tour-grid-2 .wtj-tour2-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Info list */
+.wtj-tour2-info {
+  list-style: none;
+  margin: 14px 0 20px;
+  padding: 0;
+}
+
+.wtj-tour2-info li {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.wtj-tour2-info-label {
+  font-weight: 600;
+  color: var(--wtj-navy);
+}
+
+/* Buttons stay at the bottom so both cards line up */
+.wtj-tour2-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid rgba(2, 31, 89, 0.08);
+}
+
+.wtj-tour2-actions .wtj-tour2-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 10px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 8px;
+  transition: all .25s ease;
+}
+
+.wtj-tour2-btn-book {
+  background: var(--wtj-orange);
+  border: 2px solid var(--wtj-orange);
+  color: #fff;
+}
+
+.wtj-tour2-btn-book:hover {
+  background: #d4620a;
+  border-color: #d4620a;
+  transform: translateY(-2px);
+}
+
+.wtj-tour2-btn-details {
+  background: transparent;
+  border: 2px solid var(--wtj-blue);
+  color: var(--wtj-blue);
+}
+
+.wtj-tour2-btn-details:hover {
+  background: var(--wtj-blue);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Phones: one card per row */
+@media (max-width: 700px) {
+  .wtj-tour-grid.wtj-tour-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ===== "Coming soon" card ===== */
+.wtj-soon-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+  padding: 36px 28px;
+  min-height: 100%;
+  background: #f7f9fd;
+  border: 2px dashed rgba(2, 31, 89, 0.2);
+  border-radius: var(--wtj-radius);
+  transition: border-color .25s ease, box-shadow .25s ease;
+}
+
+.wtj-soon-card:hover {
+  border-color: var(--wtj-orange);
+  box-shadow: 0 10px 26px rgba(2, 31, 89, 0.08);
+}
+
+.wtj-soon-icon {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(242, 116, 5, 0.12);
+}
+
+.wtj-soon-icon i {
+  font-size: 30px;
+  color: var(--wtj-orange);
+}
+
+.wtj-soon-text h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--wtj-navy);
+  margin-bottom: 8px;
+}
+
+.wtj-soon-text p {
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: #666;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.wtj-soon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 26px;
+  background: var(--wtj-orange);
+  border: 2px solid var(--wtj-orange);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all .25s ease;
+}
+
+.wtj-soon-btn i {
+  font-size: 18px;
+}
+
+.wtj-soon-btn:hover {
+  background: #d4620a;
+  border-color: #d4620a;
+  transform: translateY(-2px);
+}
+
+/* Full-width version (no tours at all): horizontal layout on desktop */
+.wtj-soon-card.wtj-soon-full {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  text-align: left;
+  gap: 24px;
+  padding: 28px 32px;
+}
+
+.wtj-soon-full .wtj-soon-text {
+  flex: 1;
+}
+
+.wtj-soon-full .wtj-soon-text p {
+  margin: 0;
+  max-width: none;
+}
+
+/* Phones: stack everything in the middle */
+@media (max-width: 700px) {
+  .wtj-soon-card.wtj-soon-full {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 22px;
+  }
+
+  .wtj-soon-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ===== Tour image viewer ===== */
+.wtj-imgbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  display: flex;
+  flex-direction: column;
+  background: rgba(0, 0, 0, .92);
+}
+
+.wtj-imgbox[hidden] {
+  display: none;
+}
+
+.wtj-imgbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  color: #fff;
+}
+
+.wtj-imgbox-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wtj-imgbox-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.wtj-imgbox-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 0;
+  cursor: pointer;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: background .2s ease;
+}
+
+.wtj-imgbox-download {
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: var(--wtj-orange);
+}
+
+.wtj-imgbox-download:hover {
+  background: #d4620a;
+}
+
+.wtj-imgbox-close {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .15);
+  font-size: 22px;
+}
+
+.wtj-imgbox-close:hover {
+  background: var(--wtj-orange);
+}
+
+.wtj-imgbox-stage {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 18px 20px;
+  overflow: auto;
+}
+
+.wtj-imgbox-stage img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, .5);
+}
+
+/* Hide floating Call / WhatsApp buttons while the viewer is open */
+body:has(.wtj-imgbox:not([hidden])) .wtj-whatsapp-float,
+body:has(.wtj-imgbox:not([hidden])) .wtj-call-float {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  .wtj-imgbox-bar {
+    padding: 10px 12px;
+  }
+
+  .wtj-imgbox-download {
+    padding: 9px 14px;
+    font-size: 13px;
+  }
+
+  .wtj-imgbox-stage {
+    padding: 0 10px 14px;
+  }
+}
+
+/* Hide floating Call / WhatsApp buttons while the destinations list is open */
+body:has(#wtjDestFab[aria-expanded="true"]) .wtj-whatsapp-float,
+body:has(#wtjDestFab[aria-expanded="true"]) .wtj-call-float,
+body:has(.wtj-dest-drawer.open) .wtj-whatsapp-float,
+body:has(.wtj-dest-drawer.open) .wtj-call-float,
+body:has(.wtj-dest-drawer.is-open) .wtj-whatsapp-float,
+body:has(.wtj-dest-drawer.is-open) .wtj-call-float,
+body:has(.wtj-dest-drawer.active) .wtj-whatsapp-float,
+body:has(.wtj-dest-drawer.active) .wtj-call-float {
+  display: none !important;
+}
